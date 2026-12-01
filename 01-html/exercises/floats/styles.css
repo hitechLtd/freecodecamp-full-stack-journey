@@ -1,0 +1,26 @@
+.container  {
+    border: 1px solid black;
+}
+
+/* clear fix */
+.container::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+img  {
+    float: left;
+    margin-right:20px;
+
+}
+/* position css */
+body {
+    background-color: #eeeeee;
+}
+.positioned {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+
+}
